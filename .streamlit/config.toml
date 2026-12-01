@@ -1,0 +1,7 @@
+# Bảng màu "Institutional Teal". Màu đèn cảnh báo và thẻ nằm trong src/app/theme.py.
+[theme]
+primaryColor = "#176B68"
+backgroundColor = "#F2F5F4"
+secondaryBackgroundColor = "#E5EFEC"
+textColor = "#263238"
+font = "sans serif"

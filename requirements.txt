@@ -1,0 +1,7 @@
+requests
+pandas
+python-dotenv
+ssi-sdk   # chỉ cần cho phần stream (Python 3.10+)
+pytest
+numpy
+streamlit
